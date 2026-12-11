@@ -1,0 +1,10 @@
+torch==2.12.0.dev20260408+cu128
+datasets==4.4.1
+sentencepiece==0.2.0
+sacrebleu==2.6.0
+matplotlib==3.10.9
+bert-score==0.3.13
+transformers==4.57.6
+numpy==2.2.6
+filelock==4.1.0
+huggingface-hub==0.36.2

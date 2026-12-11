@@ -1,0 +1,127 @@
+{
+  "E1": {
+    "training": {
+      "mode": "full",
+      "model": "E1",
+      "seed": 42,
+      "epochs": 50,
+      "lr": 0.001,
+      "dropout": 0.1,
+      "smoothing": 0.1,
+      "batch": 64,
+      "amp": false,
+      "run": null,
+      "native_gru": true
+    },
+    "cudnn_enabled": false,
+    "vocab_sha256": "3e52a475f70ace0d40458bb4fffc6c5447e6574e5da008ce2e9c23b69ef285f4",
+    "decoding": {
+      "beam": 8,
+      "alpha": 1
+    }
+  },
+  "E2": {
+    "training": {
+      "mode": "full",
+      "model": "E2",
+      "seed": 42,
+      "epochs": 50,
+      "lr": 0.001,
+      "dropout": 0.1,
+      "smoothing": 0.0,
+      "batch": 64,
+      "amp": false,
+      "run": null
+    },
+    "cudnn_enabled": true,
+    "vocab_sha256": "3e52a475f70ace0d40458bb4fffc6c5447e6574e5da008ce2e9c23b69ef285f4",
+    "decoding": {
+      "beam": 8,
+      "alpha": 1
+    }
+  },
+  "E3": {
+    "training": {
+      "mode": "bonus_full",
+      "model": "E3",
+      "seed": 42,
+      "epochs": 50,
+      "lr": 0.001,
+      "dropout": 0.1,
+      "smoothing": 0.1,
+      "batch": 64,
+      "amp": false,
+      "run": null,
+      "cudnn_enabled": false
+    },
+    "cudnn_enabled": false,
+    "vocab_sha256": "3e52a475f70ace0d40458bb4fffc6c5447e6574e5da008ce2e9c23b69ef285f4",
+    "decoding": {
+      "beam": 8,
+      "alpha": 1
+    }
+  },
+  "E4": {
+    "training": {
+      "mode": "bonus_full",
+      "model": "E4",
+      "seed": 42,
+      "epochs": 50,
+      "lr": 0.001,
+      "dropout": 0.1,
+      "smoothing": 0.0,
+      "batch": 64,
+      "amp": false,
+      "run": null,
+      "cudnn_enabled": true
+    },
+    "cudnn_enabled": true,
+    "vocab_sha256": "3e52a475f70ace0d40458bb4fffc6c5447e6574e5da008ce2e9c23b69ef285f4",
+    "decoding": {
+      "beam": 4,
+      "alpha": 1
+    }
+  },
+  "E6": {
+    "training": {
+      "mode": "bonus_full",
+      "model": "E6",
+      "seed": 42,
+      "epochs": 50,
+      "lr": 0.001,
+      "dropout": 0.1,
+      "smoothing": 0.1,
+      "batch": 64,
+      "amp": false,
+      "run": null,
+      "cudnn_enabled": false
+    },
+    "cudnn_enabled": false,
+    "vocab_sha256": "3e52a475f70ace0d40458bb4fffc6c5447e6574e5da008ce2e9c23b69ef285f4",
+    "decoding": {
+      "beam": 8,
+      "alpha": 0
+    }
+  },
+  "E7": {
+    "training": {
+      "mode": "bonus_full",
+      "model": "E7",
+      "seed": 42,
+      "epochs": 50,
+      "lr": 0.001,
+      "dropout": 0.1,
+      "smoothing": 0.0,
+      "batch": 64,
+      "amp": false,
+      "run": null,
+      "cudnn_enabled": true
+    },
+    "cudnn_enabled": true,
+    "vocab_sha256": "3e52a475f70ace0d40458bb4fffc6c5447e6574e5da008ce2e9c23b69ef285f4",
+    "decoding": {
+      "beam": 4,
+      "alpha": 1
+    }
+  }
+}
