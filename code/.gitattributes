@@ -1,0 +1,9 @@
+*.py text eol=lf
+*.json -text
+*.csv -text
+*.txt -text
+*.md -text
+*.yaml -text
+*.pt binary
+*.png binary
+*.f32 binary

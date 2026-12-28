@@ -1,0 +1,28 @@
+{
+  "key": "bright",
+  "seed": 17,
+  "power": 1,
+  "acc": 0.7286012526096033,
+  "macro_f1": 0.6532032236246795,
+  "loss": 0.6752380728721619,
+  "epoch": 3,
+  "epochs": 10,
+  "seconds": 10.907340199977625,
+  "peak_mib": 1259.181640625,
+  "trainable": 201353,
+  "block_params": 0,
+  "total": 212105609,
+  "effective_batch": 64,
+  "micro": 64,
+  "accumulation": 1,
+  "validation_ms": 0.039844189283795135,
+  "restored_max_error": 0.0,
+  "sha256": "00806dd020bd3f9e4f9ca411c818ff803935f8229bc85837e4c823dd947be045",
+  "class_weights": [
+    0.5582922697067261,
+    1.1179612874984741,
+    3.181286573410034
+  ],
+  "best_block_change": 0,
+  "frozen_check": true
+}
