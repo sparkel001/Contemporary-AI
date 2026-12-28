@@ -1,0 +1,22 @@
+{
+  "signature": "6670de00f93d4af08aff17997cc6c512085895eb42b2d54e3f0d9bc207f29008",
+  "pooled_hash": "8155d577f5c609da47219a87c56759d1c05273de8adf974908b1085e3fb62341",
+  "sha256": "b7276f80283c6c9b1e36120d050cb299b24a94279725e33cef69bf42e2bdf23a",
+  "shape": [
+    3199,
+    128,
+    768
+  ],
+  "batch": 32,
+  "code": "647bf99867af7d958f8154c86dfda6a6d0099eff5e06feffb05c09ef7aa65b3b",
+  "max_pooled_error": 0.0,
+  "frozen": true,
+  "extraction_s": {
+    "train": 7.4813314999919385,
+    "val": 1.2081823000044096
+  },
+  "val_ms": 2.522301252618809,
+  "load_s": 7.395646899996791,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "peak_mib": 651.044921875
+}

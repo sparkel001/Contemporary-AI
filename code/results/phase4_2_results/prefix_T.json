@@ -1,0 +1,14 @@
+{
+  "key": "E1",
+  "block": "encoder.layer.11",
+  "max_std_error": 4.172325134277344e-06,
+  "shape": [
+    3199,
+    128,
+    768
+  ],
+  "seconds": 21.81018340002629,
+  "peak_mib": 1509.3037109375,
+  "signature": "6670de00f93d4af08aff17997cc6c512085895eb42b2d54e3f0d9bc207f29008",
+  "sha256": "0e554c1ad9899049938aa994c16cd4b9f8d83ef1d82113241032b14fc0bebe46"
+}

@@ -1,0 +1,34 @@
+{
+  "scope": "post_hoc_exploratory",
+  "unit": "percentage points",
+  "groups": 770,
+  "items": 801,
+  "draws": 5000,
+  "seed": 2026,
+  "weight_sha256": "9bf3dada9bbd6b47b80aa50f117a4da11c532eec32a7bddd5489e36054fff997",
+  "models": {
+    "E8": {
+      "mean_macro_f1": 0.6305937029222605,
+      "ensemble_macro_f1": 0.6298988771281964,
+      "gain_pp": {
+        "point": -0.06948257940641023,
+        "lo": -2.099832605400379,
+        "hi": 1.9084470011217705
+      }
+    },
+    "E10_1": {
+      "mean_macro_f1": 0.6321980476091394,
+      "ensemble_macro_f1": 0.6631062431983875,
+      "gain_pp": {
+        "point": 3.0908195589248066,
+        "lo": 1.3175221850665237,
+        "hi": 4.889501139779565
+      }
+    }
+  },
+  "gain_difference_pp": {
+    "point": 3.160302138331217,
+    "lo": 0.4374364258639382,
+    "hi": 5.945872790305795
+  }
+}

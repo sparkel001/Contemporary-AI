@@ -1,0 +1,14 @@
+{
+  "key": "E3",
+  "block": "vision_model.encoder.layers.11",
+  "max_std_error": 0.0,
+  "shape": [
+    3199,
+    50,
+    768
+  ],
+  "seconds": 36.63921819999814,
+  "peak_mib": 1316.46630859375,
+  "signature": "34d11fddc7b29a13a479b5dbdc27acbb538d407c9be6d4735c2cec315ec1bc11",
+  "sha256": "fa8c374ef8a7b16ae8569d7a08375c939674f33cb185d8be165d22fb6fe0ff6c"
+}

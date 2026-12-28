@@ -1,0 +1,19 @@
+{
+  "groups": 770,
+  "samples": 801,
+  "size_histogram": {
+    "1": 742,
+    "2": 27,
+    "5": 1
+  },
+  "weight_sha256": "9bf3dada9bbd6b47b80aa50f117a4da11c532eec32a7bddd5489e36054fff997",
+  "draws": 5000,
+  "seed": 2026,
+  "unit": "train_group",
+  "quantiles": [
+    0.025,
+    0.975
+  ],
+  "contrast": "E10_1_minus_E8",
+  "generator": "numpy.default_rng.multinomial"
+}

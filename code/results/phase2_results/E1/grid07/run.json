@@ -1,0 +1,20 @@
+{
+  "model": "E1",
+  "run": "grid07",
+  "seed": 42,
+  "lr": 0.001,
+  "dropout": 0.4,
+  "hidden": 512,
+  "acc": 0.7223382045929019,
+  "macro_f1": 0.5923014130669072,
+  "loss": 0.9449508190155029,
+  "epoch": 7,
+  "epochs": 14,
+  "train_s": 4.401775699981954,
+  "head_ms": 0.01634523173354737,
+  "encoder_ms": 11.923977244224416,
+  "trainable": 395267,
+  "total": 124450307,
+  "peak_encoder_mib": 651.138671875,
+  "head_peak_cuda_mib": 0
+}

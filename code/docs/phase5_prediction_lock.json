@@ -1,0 +1,26 @@
+{
+  "freeze": "dfa7e2b82c44127b3b614859914bd17c5c5bdcc7",
+  "config": "8ae911086aeeb084ce8074d7b26e19ee4acfabbc26589dcb5a75d6d633d1f345",
+  "protocol": "9230a70ccd25a438e9caf013bdb758a8d654cba1db2566120466c31ad3a1c252",
+  "holdout_order": "65be35f345e77222eab6a5d9494950a325cb28b13387779c0eb7771c69681fc6",
+  "official_order": "7ec2bcdafe4833b4f33a7986272b0b328934c5783a11cc99f31f2a4d7745021a",
+  "template": "30080bdadb65d757bf890fba365e5bb3905a80a44341e0e08924feea947711b0",
+  "files": {
+    "phase5_results/holdout/E10_1/17.csv": "5c1c86fb9d285c5dc5a60c8a36c911f36d200204bb81212aaa247c3004829f68",
+    "phase5_results/holdout/E10_1/73.csv": "88aa20e4b4c21205e83e841585283fe26753026772a1ac5751dd2870e2769660",
+    "phase5_results/holdout/E10_1/101.csv": "042d05a31dde408a4daedfcb869f83386825071588de35567e9c5dbdfc5061e7",
+    "phase5_results/holdout/E10_1/ensemble.csv": "a7f130c0fdfc58f5a5ac24628806c62368d2d0c7efa39f444bfa2365b94d548e",
+    "phase5_results/holdout/E8/17.csv": "68a448752ce2ab589987675dfcf980fd56ecaa67297ae036339b21ec14c1a055",
+    "phase5_results/holdout/E8/73.csv": "a8b510d3a84259fa547d88c1ce269db57e05e2ebe27808ec2759196ef49f0f66",
+    "phase5_results/holdout/E8/101.csv": "95a677697e3f7d786500b97a9cc9703c63b1ccd64ce8f667e86e825e262f5cfb",
+    "phase5_results/holdout/E8/ensemble.csv": "7f713b525da0c37e092d54c44e97394e09fe54f42a8b626341be33e8e80fc252",
+    "phase5_results/official/E10_1/17.csv": "1347578b799dcd4009412263479b28b7273c1f9fe58a752c5e2d2c3d795c2250",
+    "phase5_results/official/E10_1/73.csv": "7973861288d8ee549a3c87be33cdc742d5cb3544b0d187580a607cd7d5a3f814",
+    "phase5_results/official/E10_1/101.csv": "090799379f9c4a89c338b30aba917f9802b77c9878d68b68fb4fe96bd257e64a",
+    "phase5_results/official/E10_1/ensemble.csv": "bd93ca11f3e5c2a57e084649d380fa99d013e5ebef7aa98afe4b9ad2e92820d6",
+    "phase5_results/official/test_without_label.txt": "d35c31a7ddca94154d94e90ebd123bd2372511397d7f54673733ebf19a7d18d1"
+  },
+  "started_utc": "2026-12-27T10:57:44.483639+00:00",
+  "holdout_saved_utc": "2026-12-27T10:58:16.074152+00:00",
+  "sealed_utc": "2026-12-27T10:58:32.352750+00:00"
+}

@@ -1,0 +1,17 @@
+parameter,numel,first_grad,first_update
+vision_model.encoder.layers.11.self_attn.k_proj.weight,589824,0.19578416645526886,0.0023017723578959703
+vision_model.encoder.layers.11.self_attn.k_proj.bias,768,1.1224484296690207e-05,7.467321120202541e-05
+vision_model.encoder.layers.11.self_attn.v_proj.weight,589824,1.2316993474960327,0.0023028969299048185
+vision_model.encoder.layers.11.self_attn.v_proj.bias,768,0.0703212097287178,8.307865937240422e-05
+vision_model.encoder.layers.11.self_attn.q_proj.weight,589824,0.1586192101240158,0.002301655476912856
+vision_model.encoder.layers.11.self_attn.q_proj.bias,768,0.005525077693164349,8.315499871969223e-05
+vision_model.encoder.layers.11.self_attn.out_proj.weight,589824,0.6655495166778564,0.002303133485838771
+vision_model.encoder.layers.11.self_attn.out_proj.bias,768,0.14691470563411713,8.310833072755486e-05
+vision_model.encoder.layers.11.layer_norm1.weight,768,0.017252463847398758,8.28899210318923e-05
+vision_model.encoder.layers.11.layer_norm1.bias,768,0.03738795220851898,8.316912135342136e-05
+vision_model.encoder.layers.11.mlp.fc1.weight,2359296,0.6618176698684692,0.004604481626302004
+vision_model.encoder.layers.11.mlp.fc1.bias,3072,0.01971038617193699,0.00016626071010250598
+vision_model.encoder.layers.11.mlp.fc2.weight,2359296,0.9536420106887817,0.004606700036674738
+vision_model.encoder.layers.11.mlp.fc2.bias,768,0.14732955396175385,8.311546116601676e-05
+vision_model.encoder.layers.11.layer_norm2.weight,768,0.005185770336538553,8.255009015556425e-05
+vision_model.encoder.layers.11.layer_norm2.bias,768,0.007086870260536671,8.293837163364515e-05

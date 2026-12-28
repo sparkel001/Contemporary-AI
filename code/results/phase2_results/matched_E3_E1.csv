@@ -1,0 +1,10 @@
+seed,label,both,image_only,text_only,neither
+17,positive,213,36,27,10
+17,negative,61,22,31,29
+17,neutral,7,12,5,26
+73,positive,207,45,25,9
+73,negative,65,17,39,22
+73,neutral,5,10,7,28
+101,positive,199,39,32,16
+101,negative,67,18,31,27
+101,neutral,6,9,4,31

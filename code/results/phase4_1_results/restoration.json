@@ -1,0 +1,119 @@
+{
+  "passed": true,
+  "models": [
+    {
+      "key": "E8",
+      "seed": 17,
+      "sha256": "cd3ee83cf13f0792c615cb9c0a1e411aba0235534dd2d0d4e7e58ec4c70a0130",
+      "max_abs": 0.0,
+      "changed": 0,
+      "epoch": 10,
+      "previous_epoch": 10,
+      "params": {
+        "lr": 0.0003,
+        "dropout": 0.1
+      },
+      "differences": {
+        "macro_f1": 0.0,
+        "acc": 0.0,
+        "loss": 0.0,
+        "objective": 0.0
+      }
+    },
+    {
+      "key": "E8",
+      "seed": 73,
+      "sha256": "5e5b757a85ba920aa3bae7c3b12f7d07be17e0b0b2a90942be95069b276691dc",
+      "max_abs": 0.0,
+      "changed": 0,
+      "epoch": 5,
+      "previous_epoch": 5,
+      "params": {
+        "lr": 0.0003,
+        "dropout": 0.1
+      },
+      "differences": {
+        "macro_f1": 0.0,
+        "acc": 0.0,
+        "loss": 0.0,
+        "objective": 0.0
+      }
+    },
+    {
+      "key": "E8",
+      "seed": 101,
+      "sha256": "3d063944717cba9608f56cf88fe4881f7b84789ee90fcc6b7b19e2054d0453da",
+      "max_abs": 0.0,
+      "changed": 0,
+      "epoch": 5,
+      "previous_epoch": 5,
+      "params": {
+        "lr": 0.0003,
+        "dropout": 0.1
+      },
+      "differences": {
+        "macro_f1": 0.0,
+        "acc": 0.0,
+        "loss": 0.0,
+        "objective": 0.0
+      }
+    },
+    {
+      "key": "E9",
+      "seed": 17,
+      "sha256": "449bd7cc8f6e74327ed922983fab326d91e5d96ec99c99e0a21538c8b58de514",
+      "max_abs": 0.0,
+      "changed": 0,
+      "epoch": 14,
+      "previous_epoch": 14,
+      "params": {
+        "lr": 0.0003,
+        "dropout": 0.4
+      },
+      "differences": {
+        "macro_f1": 0.0,
+        "acc": 0.0,
+        "loss": 0.0,
+        "objective": 0.0
+      }
+    },
+    {
+      "key": "E9",
+      "seed": 73,
+      "sha256": "d45ce19814777a251b211f415f0cf03378097821e1afa506ea0f54509c312261",
+      "max_abs": 0.0,
+      "changed": 0,
+      "epoch": 5,
+      "previous_epoch": 5,
+      "params": {
+        "lr": 0.0003,
+        "dropout": 0.4
+      },
+      "differences": {
+        "macro_f1": 0.0,
+        "acc": 0.0,
+        "loss": 0.0,
+        "objective": 0.0
+      }
+    },
+    {
+      "key": "E9",
+      "seed": 101,
+      "sha256": "58c7c95fd5752b4185893c4653d6037090364166a5cc187aceb3fdcc6986bbb9",
+      "max_abs": 0.0,
+      "changed": 0,
+      "epoch": 6,
+      "previous_epoch": 6,
+      "params": {
+        "lr": 0.0003,
+        "dropout": 0.4
+      },
+      "differences": {
+        "macro_f1": 0.0,
+        "acc": 0.0,
+        "loss": 0.0,
+        "objective": 0.0
+      }
+    }
+  ]
+}

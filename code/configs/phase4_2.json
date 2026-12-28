@@ -1,0 +1,64 @@
+{
+  "baseline": "E8",
+  "screen": 42,
+  "seeds": [
+    17,
+    73,
+    101
+  ],
+  "lr": 0.0003,
+  "dropout": 0.1,
+  "aux": 0.2,
+  "batch": 64,
+  "micro": 32,
+  "epochs": 40,
+  "patience": 7,
+  "wd": 0.01,
+  "search": {
+    "E10": [
+      {
+        "power": 0.5
+      },
+      {
+        "power": 1
+      }
+    ],
+    "E11": [
+      {
+        "mask": 0.1
+      },
+      {
+        "mask": 0.3
+      }
+    ],
+    "E12-T": [
+      {
+        "side": "T",
+        "block_lr": 0.000003
+      },
+      {
+        "side": "T",
+        "block_lr": 0.00001
+      }
+    ],
+    "E12-V": [
+      {
+        "side": "V",
+        "block_lr": 0.000003
+      },
+      {
+        "side": "V",
+        "block_lr": 0.00001
+      }
+    ]
+  },
+  "bootstrap": 5000,
+  "bootstrap_seed": 2026,
+  "e13": {
+    "min_gain": 0.005,
+    "min_acc": -0.01,
+    "min_wins": 2
+  },
+  "coverage": 0.9,
+  "bins": 10
+}

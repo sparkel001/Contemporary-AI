@@ -1,0 +1,69 @@
+{
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cuda": "12.8",
+  "items": 511,
+  "wall_s": 16.193230200035032,
+  "steps": [
+    {
+      "task": "E1",
+      "samples": 511,
+      "seconds": 6.406156700046267,
+      "ms_per_item": 12.536510176215787,
+      "peak_allocated_mib": 643.73046875,
+      "truncated": 1,
+      "encoding_seconds": 5.551304499967955
+    },
+    {
+      "task": "E3",
+      "samples": 511,
+      "seconds": 9.586772600014228,
+      "ms_per_item": 18.76080743642706,
+      "peak_allocated_mib": 563.80615234375,
+      "truncated": 0,
+      "encoding_seconds": 9.037338099966291
+    },
+    {
+      "task": "restore_E10_1_17",
+      "samples": 511,
+      "seconds": 0.03305589995579794,
+      "ms_per_item": 0.06468864961995684,
+      "peak_allocated_mib": 168.53564453125
+    },
+    {
+      "task": "forward_E10_1_17",
+      "samples": 511,
+      "seconds": 0.026390000013634562,
+      "ms_per_item": 0.05164383564312047,
+      "peak_allocated_mib": 268.60400390625
+    },
+    {
+      "task": "restore_E10_1_73",
+      "samples": 511,
+      "seconds": 0.01856579998275265,
+      "ms_per_item": 0.036332289594427886,
+      "peak_allocated_mib": 168.53564453125
+    },
+    {
+      "task": "forward_E10_1_73",
+      "samples": 511,
+      "seconds": 0.019439600000623614,
+      "ms_per_item": 0.038042270059928794,
+      "peak_allocated_mib": 268.60400390625
+    },
+    {
+      "task": "restore_E10_1_101",
+      "samples": 511,
+      "seconds": 0.021936199977062643,
+      "ms_per_item": 0.0429279842995355,
+      "peak_allocated_mib": 168.53564453125
+    },
+    {
+      "task": "forward_E10_1_101",
+      "samples": 511,
+      "seconds": 0.014460100035648793,
+      "ms_per_item": 0.02829765173316789,
+      "peak_allocated_mib": 268.60400390625
+    }
+  ],
+  "peak_mib": 643.73046875
+}

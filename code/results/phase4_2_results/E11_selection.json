@@ -1,0 +1,61 @@
+{
+  "selected": 0,
+  "screen": [
+    {
+      "key": "E11_0",
+      "seed": 42,
+      "mask": 0.1,
+      "acc": 0.7494780793319415,
+      "macro_f1": 0.6643012104325111,
+      "loss": 0.8506120443344116,
+      "epoch": 7,
+      "epochs": 14,
+      "seconds": 13.503648300014902,
+      "peak_mib": 1057.181640625,
+      "trainable": 201353,
+      "block_params": 0,
+      "total": 212105609,
+      "effective_batch": 64,
+      "micro": 64,
+      "accumulation": 1,
+      "validation_ms": 0.03891189980175457,
+      "restored_max_error": 0.0,
+      "sha256": "28eaf16dbe076d37230a72eff5e2dcc4e74b4999c3b5c9ec804232018c74de18",
+      "class_weights": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "best_block_change": 0,
+      "frozen_check": true
+    },
+    {
+      "key": "E11_1",
+      "seed": 42,
+      "mask": 0.3,
+      "acc": 0.7599164926931107,
+      "macro_f1": 0.6532571093711379,
+      "loss": 0.6491788625717163,
+      "epoch": 4,
+      "epochs": 11,
+      "seconds": 10.97408329998143,
+      "peak_mib": 1057.181640625,
+      "trainable": 201353,
+      "block_params": 0,
+      "total": 212105609,
+      "effective_batch": 64,
+      "micro": 64,
+      "accumulation": 1,
+      "validation_ms": 0.03450772441987133,
+      "restored_max_error": 0.0,
+      "sha256": "b9cd09014ee4af3b7985669225cb5bd77261394f60680e8d87a0898984f3a7b2",
+      "class_weights": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "best_block_change": 0,
+      "frozen_check": true
+    }
+  ]
+}

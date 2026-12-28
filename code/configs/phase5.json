@@ -1,0 +1,209 @@
+{
+  "final": "E10_1",
+  "reference": "E8",
+  "internal_only": [
+    "E12-V_0"
+  ],
+  "code_commit": "f9d5bd96b6882eff2f7e2bdb8d26dc0aa0c4df02",
+  "source_sha256": {
+    "scripts/engine5.py": "f3d4323a65dafb6287979a32d1d3e2cc632a7f8cb022fd90139e7276b18a59bf",
+    "scripts/phase5_common.py": "bcbfbeeb9cf375427edddac19a34e7bc3dd6ee3aae57ad122eda42af6ff831a8",
+    "scripts/predict5.py": "473a2982af60e95eaa844ed185482009e3ecf691699bfbc3b84b8df729d76fd3",
+    "scripts/score5.py": "9ed6e7ecab3849f18f2449f67ccad11a2b437ff17662a89e69c24e6b468aaedc",
+    "scripts/evaluate5.py": "586018f0dcca780b3740fa24065fa76befa9f3836e1ff69bdac48878ece8338e",
+    "scripts/validate5.py": "40825a7622f1e0a77449193ace28628e02b886db19eff5cfed75a755b5ffcabb",
+    "scripts/intervene41.py": "120227a90f30d2bd6076417af3a6c8754e53a9eebf76dbe75cd61371767586c5",
+    "src/features.py": "c2056e384951fca46a57ccac0e7050f861270fbad5f1f21ccd40e028d83edde3",
+    "src/fusion.py": "40fbd551835434c5b32bd7bf202a00c52d94428a5c353ceb33d49e02ea379d93",
+    "src/phase41.py": "12539c62cbc8a6debb08e5626015fe5fd5ba098d14a7cdb361ead04d15c21cab",
+    "src/local_features.py": "647bf99867af7d958f8154c86dfda6a6d0099eff5e06feffb05c09ef7aa65b3b",
+    "src/audit.py": "482ef906c8ca66d6042e20d4fa1570b1ea7c9f50da3f0f4e95197c4d047afe05",
+    "configs/split_config.yaml": "1b6756c84a9d5114edd39926730b7a3cefa9b963cb748d6ef55d0606712087e4",
+    "configs/phase2.json": "28b6bd96f64e2cffb22dc5d81d7d8a52a2223958f61240e03955fbd6ab91d90d",
+    "configs/phase3.json": "60f13b75cfc578221dbd7dbf7e430f823386a8c54a1f63a38929f3433a09b4be",
+    "configs/phase4_1.json": "83956cd9bc4ad605c6a00fc13c8d5032a77180af1e41b0c8bf2bfb77e44ee1ab",
+    "configs/phase4_2.json": "f56e876707ff297cb02d3ff797335139ad856c265505ef33ceeba2926aa0090b"
+  },
+  "provenance": {
+    "encoders": {
+      "E1": {
+        "repo": "FacebookAI/roberta-base",
+        "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+        "files": {
+          "config.json": "ef0185e2aae6e06c5f105a285006952c340e20c7dbf43c86ec82601b13fc45e9",
+          "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+          "tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+          "tokenizer_config.json": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce",
+          "vocab.json": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655",
+          "model.safetensors": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81"
+        },
+        "processor": "RobertaTokenizer",
+        "signature": "6670de00f93d4af08aff17997cc6c512085895eb42b2d54e3f0d9bc207f29008",
+        "cache_sha256": "8155d577f5c609da47219a87c56759d1c05273de8adf974908b1085e3fb62341",
+        "dimensions": 768,
+        "mean_sha256": "169d3d0aa094ff8e79a1bf25b9429473de2da22a4869cf123e5951106446e5e5",
+        "std_sha256": "d1699182dc7338255773b5e08bb894a9360eeec43f4a74491c4e7b3b0764164b"
+      },
+      "E3": {
+        "repo": "openai/clip-vit-base-patch32",
+        "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+        "files": {
+          "config.json": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+          "preprocessor_config.json": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd",
+          "pytorch_model.bin": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f"
+        },
+        "processor": "CLIPImageProcessor",
+        "signature": "34d11fddc7b29a13a479b5dbdc27acbb538d407c9be6d4735c2cec315ec1bc11",
+        "cache_sha256": "12336ffeb9098d3f29a503b016da37ad3a07a3448805e012364fd5a29a849e95",
+        "dimensions": 512,
+        "mean_sha256": "475f33e9e81e01c8ea17fcee1fead38ec23c099140f83a3445d0f5623719ee9a",
+        "std_sha256": "4e92de3fed21863a097d640a1ea2b2a8e370897c789b72a35e4f99ba4c1ab6a4"
+      }
+    },
+    "heads": {
+      "E10_1": {
+        "17": {
+          "path": "cache/phase4_2/E10_1_17.pt",
+          "sha256": "e40cacb247b30dde57d27d0296ea96577a44b1131a7d676ed24f1c8df12f8568",
+          "epoch": 3
+        },
+        "73": {
+          "path": "cache/phase4_2/E10_1_73.pt",
+          "sha256": "34650f2062be630e1d260bbbedc3ea1e84a816d913fe203362a6567f9eb1acb8",
+          "epoch": 9
+        },
+        "101": {
+          "path": "cache/phase4_2/E10_1_101.pt",
+          "sha256": "5029adf505fb860203181f6b1d4614dbe2a0c7f28a0fab6c487590818f344cb7",
+          "epoch": 3
+        }
+      },
+      "E8": {
+        "17": {
+          "path": "cache/phase4_1/E8_17.pt",
+          "sha256": "cd3ee83cf13f0792c615cb9c0a1e411aba0235534dd2d0d4e7e58ec4c70a0130",
+          "epoch": 10
+        },
+        "73": {
+          "path": "cache/phase4_1/E8_73.pt",
+          "sha256": "5e5b757a85ba920aa3bae7c3b12f7d07be17e0b0b2a90942be95069b276691dc",
+          "epoch": 5
+        },
+        "101": {
+          "path": "cache/phase4_1/E8_101.pt",
+          "sha256": "3d063944717cba9608f56cf88fe4881f7b84789ee90fcc6b7b19e2054d0453da",
+          "epoch": 5
+        }
+      }
+    },
+    "splits": {
+      "train": "6b8a15b94d4c0bd5cb9c82c6d6139f8c964f4f1d4bd1dac6a2f41b25ba0f3de1",
+      "val": "0a4ad6ab531fe975dbe8abacf837fd188a14b2733af6a3a5f96afe15255ae381"
+    },
+    "manifest": "d32a185351b7f02b0f9e3806c3161cf05856b18cf90b8e2bed4cbcb543c313d8",
+    "labels": [
+      "positive",
+      "negative",
+      "neutral"
+    ],
+    "seeds": [
+      17,
+      73,
+      101
+    ],
+    "torch": "2.12.0.dev20260408+cu128",
+    "pillow": "12.1.1",
+    "transformers": "5.5.4",
+    "numpy": "1.26.4",
+    "standardization": {
+      "source": "inner_train_guids.txt",
+      "count": 2720,
+      "correction": 0,
+      "min_std": 1e-06,
+      "dtype": "float32",
+      "device": "cpu",
+      "threads": 1
+    }
+  },
+  "training": {
+    "architecture": "E8",
+    "dropout": 0.1,
+    "projection": 64,
+    "hidden": 128,
+    "class_weights": [
+      0.5582922697067261,
+      1.1179612874984741,
+      3.181286573410034
+    ],
+    "retrain": false
+  },
+  "preprocess": {
+    "text": "Phase 1.1 UTF-8 strip, RoBERTa, exclude padding + special tokens for mean and fusion",
+    "text_length": 128,
+    "image": {
+      "crop_size": 224,
+      "do_center_crop": true,
+      "do_normalize": true,
+      "do_resize": true,
+      "feature_extractor_type": "CLIPFeatureExtractor",
+      "image_mean": [
+        0.48145466,
+        0.4578275,
+        0.40821073
+      ],
+      "image_std": [
+        0.26862954,
+        0.26130258,
+        0.27577711
+      ],
+      "resample": 3,
+      "size": 224
+    },
+    "image_global": "projected CLS",
+    "patches": 49,
+    "local_dtype": "float16",
+    "encoder_batch": 32,
+    "head_batch": 128
+  },
+  "ensemble": {
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "dtype": "float64",
+    "rule": "mean of softmax then first argmax"
+  },
+  "holdout": {
+    "count": 801,
+    "manifest": "data/processed/val_guids.txt",
+    "manifest_sha256": "65be35f345e77222eab6a5d9494950a325cb28b13387779c0eb7771c69681fc6",
+    "primary": "ensemble macro_f1",
+    "secondary": "accuracy",
+    "per_class": [
+      "precision",
+      "recall",
+      "f1"
+    ],
+    "sd_ddof": 1,
+    "zero_division": 0
+  },
+  "bootstrap": {
+    "draws": 5000,
+    "seed": 2026,
+    "unit": "train_group",
+    "quantiles": [
+      0.025,
+      0.975
+    ],
+    "contrast": "E10_1_minus_E8",
+    "generator": "numpy.default_rng.multinomial"
+  },
+  "official": {
+    "count": 511,
+    "model": "E10_1",
+    "source": "test_without_label.txt",
+    "replace": "null",
+    "destination": "phase5_results/official/test_without_label.txt"
+  }
+}

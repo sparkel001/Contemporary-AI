@@ -1,0 +1,29 @@
+{
+  "key": "E12-T_0",
+  "seed": 73,
+  "side": "T",
+  "block_lr": 3e-06,
+  "acc": 0.7494780793319415,
+  "macro_f1": 0.6449846980693467,
+  "loss": 0.7821621894836426,
+  "epoch": 6,
+  "epochs": 13,
+  "seconds": 45.498071799986064,
+  "peak_mib": 2993.84814453125,
+  "trainable": 7289225,
+  "block_params": 7087872,
+  "total": 212105609,
+  "effective_batch": 64,
+  "micro": 32,
+  "accumulation": 2,
+  "validation_ms": 0.3457245650539524,
+  "restored_max_error": 0.0,
+  "sha256": "ff3180286ce7f3605207e64dfc962e444882450f517370a419fca4fa594cc9a6",
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "best_block_change": 0.20982025563716888,
+  "frozen_check": true
+}

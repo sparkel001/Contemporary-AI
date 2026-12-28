@@ -1,0 +1,11 @@
+{
+  "total": 39,
+  "unique": 22,
+  "predictions": {
+    "positive": 26,
+    "negative": 13
+  },
+  "both_wrong": 31,
+  "neutral": 50,
+  "always_wrong": 22
+}

@@ -1,0 +1,20 @@
+{
+  "model": "E3",
+  "run": "grid06",
+  "seed": 42,
+  "lr": 0.001,
+  "dropout": 0.4,
+  "hidden": 128,
+  "acc": 0.7077244258872651,
+  "macro_f1": 0.5928678365057449,
+  "loss": 0.8553564548492432,
+  "epoch": 7,
+  "epochs": 14,
+  "train_s": 1.3745727999776136,
+  "head_ms": 0.003020768266488139,
+  "encoder_ms": 17.94680229640694,
+  "trainable": 66051,
+  "total": 87915267,
+  "peak_encoder_mib": 465.74365234375,
+  "head_peak_cuda_mib": 0
+}

@@ -1,0 +1,51 @@
+{
+  "details": [
+    {
+      "key": "E10_1",
+      "category": "E10",
+      "delta": 0.007546231995276154,
+      "acc_delta": -0.013221990257480831,
+      "wins": 2,
+      "eligible": false,
+      "spec": {
+        "power": 1
+      }
+    },
+    {
+      "key": "E11_0",
+      "category": "E11",
+      "delta": -0.002666690221151735,
+      "acc_delta": -0.0006958942240779346,
+      "wins": 1,
+      "eligible": false,
+      "spec": {
+        "mask": 0.1
+      }
+    },
+    {
+      "key": "E12-T_0",
+      "category": "E12",
+      "delta": -0.00176943919711899,
+      "acc_delta": -0.004871259568545579,
+      "wins": 1,
+      "eligible": false,
+      "spec": {
+        "side": "T",
+        "block_lr": 3e-06
+      }
+    },
+    {
+      "key": "E12-V_0",
+      "category": "E12",
+      "delta": 0.006538967538275246,
+      "acc_delta": 0.003479471120389673,
+      "wins": 3,
+      "eligible": true,
+      "spec": {
+        "side": "V",
+        "block_lr": 3e-06
+      }
+    }
+  ],
+  "combo": null
+}

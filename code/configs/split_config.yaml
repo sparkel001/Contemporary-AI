@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "validation_fraction": 0.2,
+  "labels": [
+    "positive",
+    "negative",
+    "neutral"
+  ],
+  "normalization": "NFKC+casefold+collapse_whitespace",
+  "image_hash": "sha256",
+  "algorithm": "train_components_largest_first_then_singletons_v1",
+  "inner_seed": 43,
+  "inner_fraction": 0.15,
+  "frozen_sha256": {
+    "train": "05bc5aff42151e8f14f20ee10183987ca9859bf16d63cae9d89fe38a90ae6992",
+    "val": "65be35f345e77222eab6a5d9494950a325cb28b13387779c0eb7771c69681fc6"
+  },
+  "roles": {
+    "train": "development",
+    "val": "locked_holdout"
+  },
+  "gb18030_overrides": [
+    "3323",
+    "4499",
+    "5084"
+  ],
+  "replace_private_use": [
+    "5084"
+  ]
+}

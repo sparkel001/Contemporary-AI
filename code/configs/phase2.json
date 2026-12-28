@@ -1,0 +1,70 @@
+{
+  "models": {
+    "E1": [
+      "FacebookAI/roberta-base",
+      "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+      [
+        "config.json",
+        "merges.txt",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json",
+        "model.safetensors"
+      ]
+    ],
+    "E2": [
+      "vinai/bertweet-base",
+      "b349c1243407b0dcffeabb2337497477286e27ab",
+      [
+        "config.json",
+        "bpe.codes",
+        "vocab.txt",
+        "pytorch_model.bin"
+      ]
+    ],
+    "E3": [
+      "openai/clip-vit-base-patch32",
+      "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      [
+        "config.json",
+        "preprocessor_config.json",
+        "pytorch_model.bin"
+      ]
+    ]
+  },
+  "splits": {
+    "train": "6b8a15b94d4c0bd5cb9c82c6d6139f8c964f4f1d4bd1dac6a2f41b25ba0f3de1",
+    "val": "0a4ad6ab531fe975dbe8abacf837fd188a14b2733af6a3a5f96afe15255ae381"
+  },
+  "labels": [
+    "positive",
+    "negative",
+    "neutral"
+  ],
+  "lr": [
+    0.0003,
+    0.001,
+    0.003
+  ],
+  "dropout": [
+    0.1,
+    0.4
+  ],
+  "hidden": [
+    128,
+    512
+  ],
+  "screen": 42,
+  "repeat": [
+    17,
+    73,
+    101
+  ],
+  "epochs": 40,
+  "patience": 7,
+  "batch": 64,
+  "wd": 0.01,
+  "criterion": "highest val macro-F1, then accuracy, then lowest loss, then earliest epoch; config ties by grid order; patience counts epochs without improvement of the tuple",
+  "pooling": "masked mean excluding special tokens for text, projected CLS for CLIP; train-only per-dimension standardization",
+  "max_length": 128
+}

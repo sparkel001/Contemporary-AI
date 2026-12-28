@@ -1,0 +1,111 @@
+{
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cuda": "12.8",
+  "items": 801,
+  "wall_s": 31.427101899986155,
+  "steps": [
+    {
+      "task": "E1",
+      "samples": 801,
+      "seconds": 15.767491399950814,
+      "ms_per_item": 19.684758302060942,
+      "peak_allocated_mib": 659.1806640625,
+      "truncated": 1,
+      "encoding_seconds": 9.942689499992412
+    },
+    {
+      "task": "E3",
+      "samples": 801,
+      "seconds": 15.158824400044978,
+      "ms_per_item": 18.92487440704741,
+      "peak_allocated_mib": 618.591796875,
+      "truncated": 0,
+      "encoding_seconds": 14.508264100004453
+    },
+    {
+      "task": "restore_E10_1_17",
+      "samples": 801,
+      "seconds": 0.01984029996674508,
+      "ms_per_item": 0.02476941319194142,
+      "peak_allocated_mib": 245.44287109375
+    },
+    {
+      "task": "forward_E10_1_17",
+      "samples": 801,
+      "seconds": 0.1669242000207305,
+      "ms_per_item": 0.20839475658018788,
+      "peak_allocated_mib": 345.515625
+    },
+    {
+      "task": "restore_E10_1_73",
+      "samples": 801,
+      "seconds": 0.016627000004518777,
+      "ms_per_item": 0.02075780275220821,
+      "peak_allocated_mib": 245.44287109375
+    },
+    {
+      "task": "forward_E10_1_73",
+      "samples": 801,
+      "seconds": 0.024048199993558228,
+      "ms_per_item": 0.030022721589960336,
+      "peak_allocated_mib": 345.515625
+    },
+    {
+      "task": "restore_E10_1_101",
+      "samples": 801,
+      "seconds": 0.017150600033346564,
+      "ms_per_item": 0.021411485684577482,
+      "peak_allocated_mib": 245.44287109375
+    },
+    {
+      "task": "forward_E10_1_101",
+      "samples": 801,
+      "seconds": 0.021297400002367795,
+      "ms_per_item": 0.02658851436000973,
+      "peak_allocated_mib": 345.515625
+    },
+    {
+      "task": "restore_E8_17",
+      "samples": 801,
+      "seconds": 0.015583299973513931,
+      "ms_per_item": 0.01945480645881889,
+      "peak_allocated_mib": 245.44287109375
+    },
+    {
+      "task": "forward_E8_17",
+      "samples": 801,
+      "seconds": 0.021036299993284047,
+      "ms_per_item": 0.02626254680809494,
+      "peak_allocated_mib": 345.515625
+    },
+    {
+      "task": "restore_E8_73",
+      "samples": 801,
+      "seconds": 0.01824000000488013,
+      "ms_per_item": 0.022771535586616893,
+      "peak_allocated_mib": 245.44287109375
+    },
+    {
+      "task": "forward_E8_73",
+      "samples": 801,
+      "seconds": 0.021794100000988692,
+      "ms_per_item": 0.02720861423344406,
+      "peak_allocated_mib": 345.515625
+    },
+    {
+      "task": "restore_E8_101",
+      "samples": 801,
+      "seconds": 0.016174399992451072,
+      "ms_per_item": 0.020192759041761637,
+      "peak_allocated_mib": 245.44287109375
+    },
+    {
+      "task": "forward_E8_101",
+      "samples": 801,
+      "seconds": 0.0208816000376828,
+      "ms_per_item": 0.026069413280502874,
+      "peak_allocated_mib": 345.515625
+    }
+  ],
+  "peak_mib": 659.1806640625
+}
